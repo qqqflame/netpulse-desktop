@@ -1,0 +1,31 @@
+name: Bug report / Ошибка
+description: Report a reproducible problem / Сообщить об ошибке
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Before posting, redact public IPs, hostnames and usernames. Перед отправкой скройте IP, имена хостов и пользователей."
+  - type: input
+    id: system
+    attributes:
+      label: NetPulse version, OS and architecture / Версия, ОС и архитектура
+      placeholder: 0.3.0-beta.1, macOS, Apple Silicon
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce / Как повторить
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected vs actual behavior / Ожидание и результат
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional details / Подробности
+      description: VPN, proxy, IPv6, display scaling, multiple monitors / VPN, прокси, IPv6, масштаб и мониторы
